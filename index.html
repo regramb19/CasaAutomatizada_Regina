@@ -1,0 +1,155 @@
+<html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Hogar Inteligente - Inicio</title>
+    
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Quicksand:wght@500;700&display=swap" rel="stylesheet">
+    
+    <style>
+        /* Estilos Generales */
+        body {
+            font-family: 'Quicksand', sans-serif;
+            margin: 0;
+            padding: 20px;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+            background-color: #ffe4e1; /* Rosa pastel suave */
+            transition: background-color 0.5s ease;
+        }
+
+        /* Contenedor Principal */
+        .main-container {
+            text-align: center;
+            background-color: white;
+            padding: 40px;
+            border-radius: 30px; 
+            box-shadow: 0 15px 35px rgba(0,0,0,0.05);
+            max-width: 900px;
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+        }
+
+        /* Efecto al pasar el mouse por el contenedor */
+        .main-container:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 20px 45px rgba(255, 141, 161, 0.2);
+        }
+
+        h1 {
+            font-weight: 700;
+            color: #ff8da1; /* Rosa fuerte pastel */
+            font-size: 3.5em;
+            margin-bottom: 30px;
+            letter-spacing: -1px;
+        }
+
+        /* Galería de Tarjetas */
+        .image-gallery {
+            display: flex;
+            justify-content: center;
+            gap: 25px;
+            margin-bottom: 40px;
+            flex-wrap: wrap;
+        }
+
+        /* Estilo de las Tarjetas (Cards) */
+        .card {
+            background: white;
+            padding: 12px;
+            border-radius: 25px;
+            width: 240px;
+            border: 4px solid #ffb6c1; 
+            box-shadow: 0 8px 20px rgba(255, 182, 193, 0.3);
+            transition: all 0.3s ease;
+            display: flex;
+            flex-direction: column;
+            justify-content: space-between;
+        }
+
+        .card:hover {
+            transform: translateY(-10px); 
+            border-color: #ff8da1;
+            box-shadow: 0 12px 25px rgba(255, 141, 161, 0.4);
+        }
+
+        .card img {
+            width: 100%;
+            height: 180px;
+            object-fit: cover;
+            border-radius: 20px;
+        }
+
+        .card-title {
+            margin-top: 15px;
+            margin-bottom: 5px;
+            font-weight: 700;
+            color: #ff8da1; 
+            font-size: 1.2em;
+        }
+
+        .info-breve {
+            margin: 0;
+            padding: 0 10px 10px 10px;
+            font-size: 0.9em;
+            color: #777; 
+            line-height: 1.4;
+            font-weight: 500;
+        }
+
+        /* Estilo del Botón Principal */
+        .btn-interes {
+            display: inline-block;
+            padding: 18px 45px;
+            background-color: #efedff; /* Morado claro */
+            color: #7b61ff; 
+            text-decoration: none;
+            border-radius: 50px; 
+            font-weight: 700;
+            font-size: 1.2em;
+            transition: all 0.3s ease;
+            border: 2px solid #dcd6ff;
+        }
+
+        .btn-interes:hover {
+            background-color: #7b61ff;
+            color: white;
+            box-shadow: 0 10px 20px rgba(123, 97, 255, 0.3);
+            transform: scale(1.05);
+        }
+    </style>
+</head>
+<body>
+
+    <div class="main-container">
+        <h1>Casa Automatizada</h1>
+
+        <div class="image-gallery">
+            <div class="card">
+                <img src="https://images.pexels.com/photos/101808/pexels-photo-101808.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=1" alt="Panel inteligente">
+                <p class="card-title">Smart Control</p>
+                <p class="info-breve">Paneles centrales para gestionar todos tus dispositivos desde un solo lugar.</p>
+            </div>
+
+            <div class="card">
+                <img src="https://images.pexels.com/photos/5997967/pexels-photo-5997967.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=1" alt="Luces LED">
+                <p class="card-title">Luces Mágicas</p>
+                <p class="info-breve">Iluminación inteligente que cambia de color y se adapta a tu estado de ánimo.</p>
+            </div>
+
+            <div class="card">
+                <img src="https://images.pexels.com/photos/2769274/pexels-photo-2769274.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=1" alt="Alexa">
+                <p class="card-title">Asistente Virtual</p>
+                <p class="info-breve">Controla tu hogar usando solo tu voz con dispositivos como Alexa o Google Home.</p>
+            </div>
+        </div>
+
+        <a href="automatizada.html" class="btn-interes">Ver intereses</a>
+    </div>
+
+</body>
+</html>
